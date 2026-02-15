@@ -8,7 +8,7 @@ Repository: https://github.com/Abuhoraira-06/Cybersecurity-Keyboard-Event-Monito
 
 ---
 
-## 🚀 Features
+## Features
 
 - Real-time key press monitoring (window-based)
 - Keystroke interval tracking
@@ -17,7 +17,7 @@ Repository: https://github.com/Abuhoraira-06/Cybersecurity-Keyboard-Event-Monito
 
 ---
 
-## 🛠 Requirements
+## Requirements
 
 - Python 3.8 or higher  
 (No external libraries required)
